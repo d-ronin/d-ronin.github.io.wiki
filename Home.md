@@ -26,4 +26,4 @@ What CMS to use? To make things easier, a static generator that can take markdow
 
 ## dRonin Web Site graphic design
 
-https://github.com/d-ronin/dRonin/raw/next/artwork/Logo/dronin_logo_full.svg
+![dRonin logo](https://github.com/d-ronin/dRonin/raw/next/artwork/Logo/dronin_logo_full.svg)
