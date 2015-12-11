@@ -18,10 +18,12 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 
 ## dRonin Web Site technological choices
 
-What CMS to use?
+What CMS to use? To make things easier, a static generator that can take markdown content and be used easily with github. Three choices:
 
-* Hugo http://gohugo.io/
 * Jekyll https://jekyllrb.com/
+* Hugo http://gohugo.io/
 * Middleman https://middlemanapp.com/
 
 ## dRonin Web Site graphic design
+
+https://github.com/d-ronin/dRonin/raw/next/artwork/Logo/dronin_logo_full.svg
