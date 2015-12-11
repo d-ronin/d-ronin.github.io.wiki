@@ -21,8 +21,7 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 What CMS to use?
 
 * Hugo http://gohugo.io/
-* Jekyll
-* Staticgen
-* Middleman
+* Jekyll https://jekyllrb.com/
+* Middleman https://middlemanapp.com/
 
 ## dRonin Web Site graphic design
