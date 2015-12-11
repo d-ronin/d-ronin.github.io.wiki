@@ -20,4 +20,7 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 
 What CMS to use?
 
+Consider the simple http://gohugo.io/
+
+
 ## dRonin Web Site graphic design
