@@ -15,3 +15,9 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 * [[User Documentation]] - Links to all the relevant user documentation
 * [[Developer ressources]] - Setting up a dev environment, contributing to the project, dev rules, etc
 * [[Builds and Autotune database]] - Autotown database, which is also a user build database
+
+## dRonin Web Site technological issues
+
+What CMS to use?
+
+## dRonin Web Site graphic design
