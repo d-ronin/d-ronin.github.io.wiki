@@ -16,9 +16,9 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 * [[Developer ressources]] - Setting up a dev environment, contributing to the project, dev rules, etc
 * [[Builds and Autotune database]] - Autotown database, which is also a user build database
 
-## dRonin Web Site technological choices
+## Choosing a CMS
 
-What CMS to use? To make things easier, a static generator that can take markdown content and be used easily with github. Three choices:
+To make things easier, a static generator that can take markdown content and be used easily with github. Three possible choices:
 
 * Jekyll https://jekyllrb.com/
 * Hugo http://gohugo.io/
