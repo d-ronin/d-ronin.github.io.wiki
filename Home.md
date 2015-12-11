@@ -8,9 +8,9 @@ If you want to help with the dRonin site, please join #dronin on IRC.freenode.ne
 
 ## dRonin Web Site content
 
-[[Welcome page]]
-[[About dRonin]]
-[[User Documentation]]
-[[Get started flying]]
-[[Developer ressources]]
-[[Build and Autotune]]
+* [[Welcome page]]
+* [[About dRonin]] - additional information about the project, what is it good for, and how to get involved
+* [[Get started flying]] - Get flying quick with a simple guide
+* [[User Documentation]] - Links to all the relevant user documentation
+* [[Developer ressources]] - Setting up a dev environment, contributing to the project, dev rules, etc
+* [[Builds and Autotune database]] - Autotown database, which is also a user build database
