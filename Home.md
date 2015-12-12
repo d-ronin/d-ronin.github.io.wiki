@@ -8,6 +8,7 @@ There is a discussion about the site on [dRonin issue #205](https://github.com/d
 If you want to help with the dRonin site, please join us on IRC://chat.freenode.net/dRonin or Webchat.freenode.net(https://webchat.freenode.net/?channels=#dronin)
 
 ## dRonin Web Site content
+#### Feel free to edit anything! This is just a sandbox
 
 * [[Welcome page]] - shiny logo, news/git feed to show the vigor of the project, inspirational content that is welcoming of all new users
 * [[Flight Test Team]] - Join the team of flight testers!
