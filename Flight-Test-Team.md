@@ -1,5 +1,7 @@
 It would be good to have a dedicated group of people with a variety of targets / UAVs who would be willing to test experimental code and report back their findings.
 
+One way to do this is a "builds" wiki where the test flight team can document their builds and the testing they do on them.
+
 dustin: testing on:
 * 180s with sparky, naze, and Brain
 * qav250 with a naze32 that needs to be converted. 
