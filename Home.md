@@ -11,11 +11,11 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 #### Feel free to edit anything! This is just a sandbox
 
 * [[Welcome page]] - shiny logo, news/git feed to show the vigor of the project, inspirational content that is welcoming of all new users
-* [[Flight Test Team]] - Join the team of flight testers!
-* [[About dRonin]] - additional information about the project, who and what is it good for (not just Ph.Ds!), and how to get involved  / More detailed about/FAQ page. Why does this exist? Why isn't it Tau Labs/OpenPilot/librepilot. But all I know is cleanflight, which is the best, why would I use something else?
 * [[Get started flying]] - Get flying quick with a simple guide
+* [[Flight Test Team]] - Join the team of flight testers!
 * [[User Documentation]] - Links to all the relevant user documentation
-* [[Developer ressources]] - Setting up a dev environment, contributing to the project, dev rules, etc
+* [[About dRonin]] - additional information about the project, who and what is it good for (not just Ph.Ds!), and how to get involved  / More detailed about/FAQ page. Why does this exist? Why isn't it Tau Labs/OpenPilot/librepilot. But all I know is cleanflight, which is the best, why would I use something else?
+* [[Developer ressources]] - Setting up a dev environment, contributing to the project, dev rules, etc - get involved page
 * [[Builds and Autotune database]] - Autotown database, which is also a user build database
 
 ## Choosing a CMS
@@ -28,4 +28,4 @@ To make things easier, a static generator that can take markdown content and be 
 
 ## dRonin Web Site graphic design
 
-![dRonin logo](https://github.com/d-ronin/dRonin/raw/next/artwork/Logo/dronin_logo_full.svg)
+![dRonin logo](https://github.com/d-ronin/dRonin/raw/next/branding/gcs_logo_256.png)
