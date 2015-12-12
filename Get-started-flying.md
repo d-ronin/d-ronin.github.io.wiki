@@ -1,5 +1,6 @@
 
-"transcript from the intro video"
+"transcript from the intro video" https://vimeo.com/86279413
+
 Front left motor and back right clockwise blades
 Back left and front right counterclockwise
 
