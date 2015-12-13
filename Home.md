@@ -26,6 +26,10 @@ To make things easier, a static generator that can take markdown content and be 
 * Hugo http://gohugo.io/
 * Middleman https://middlemanapp.com/
 
+There's a proposal to use Jekyll alongside a pre-made template, perhaps Skinny Bones for Jekyll https://mmistakes.github.io/skinny-bones-jekyll/
+
+However, the web site will need to integrate Autotown, the dRonin auto-tuning database https://github.com/d-ronin/autotown/wiki - However, if using Jekyll alongside Autotown (which uses angularjs) there might be a need for a workaround as described here http://www.noxidsoft.com/development/using-jekyll-and-angularjs-together/
+
 ## dRonin Web Site graphic design
 
 ![dRonin logo](https://github.com/d-ronin/dRonin/raw/next/branding/gcs_logo_256.png)
