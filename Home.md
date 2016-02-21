@@ -15,7 +15,7 @@ If you want to help with the dRonin site, please join us on IRC://chat.freenode.
 * [[Flight Test Team]] - Join the team of flight testers!
 * [[User Documentation]] - Links to all the relevant user documentation
 * [[About dRonin]] - additional information about the project, who and what is it good for (not just Ph.Ds!), and how to get involved  / More detailed about/FAQ page. Why does this exist? Why isn't it Tau Labs/OpenPilot/librepilot. But all I know is cleanflight, which is the best, why would I use something else?
-* [[Developer ressources]] - Setting up a dev environment, contributing to the project, dev rules, etc - get involved page
+* [[Developer resources]] - Setting up a dev environment, contributing to the project, dev rules, etc - get involved page
 * [[Builds and Autotune database]] - Autotown database, which is also a user build database
 
 ## Choosing a CMS
